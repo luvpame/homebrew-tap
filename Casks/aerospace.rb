@@ -1,4 +1,4 @@
-cask "aerospace-fork" do
+cask "aerospace" do
   version "0.1.0"
   sha256 "75be3f434ebf2d4e6535bb3b789180fb81655f091e6ae1f934ad72870a8719c0"
 
@@ -6,8 +6,6 @@ cask "aerospace-fork" do
   name "AeroSpace (luvpame fork)"
   desc "Tiling window manager fork with focus border, workspace bar and layout preview"
   homepage "https://github.com/luvpame/AeroSpace"
-
-  conflicts_with cask: "aerospace"
 
   app "AeroSpace-v#{version}/AeroSpace.app"
   binary "AeroSpace-v#{version}/bin/aerospace"

@@ -2,10 +2,10 @@
 
 Personal Homebrew tap.
 
-## aerospace-fork
+## aerospace
 
 ```sh
-brew install --cask luvpame/tap/aerospace-fork
+brew install --cask luvpame/tap/aerospace
 ```
 
 Fork of [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) with a focus
