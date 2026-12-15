@@ -11,10 +11,11 @@ cask "aerospace" do
   binary "AeroSpace-v#{version}/bin/aerospace"
 
   # The app is signed with a self-signed certificate for TCC permission stability,
-  # not notarized. Strip quarantine in case the download ever carries it
+  # not notarized. Strip quarantine from everything staged, or Gatekeeper blocks
+  # the CLI binary with a malware warning even though the app itself opens
   postflight do
     system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/AeroSpace.app"],
+                   args: ["-dr", "com.apple.quarantine", staged_path.to_s],
                    must_succeed: false
   end
 
