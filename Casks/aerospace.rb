@@ -1,8 +1,8 @@
 cask "aerospace" do
-  version "0.2.0"
-  sha256 "8e97a8092348c1c3bd7691a3e8a6e53cfbe660ed87feb118c9db9c48a681fc5c"
+  version "dev.3"
+  sha256 "1ebc6f6dec5f77da0346c22eb7979f63e15abb2d42384445868825b08312459a"
 
-  url "https://github.com/luvpame/AeroSpace/releases/download/v#{version}/AeroSpace-v#{version}.zip"
+  url "https://github.com/luvpame/AeroSpace/releases/download/dev/AeroSpace-v#{version}.zip"
   name "AeroSpace (luvpame fork)"
   desc "Tiling window manager fork with focus border, workspace bar and layout preview"
   homepage "https://github.com/luvpame/AeroSpace"
