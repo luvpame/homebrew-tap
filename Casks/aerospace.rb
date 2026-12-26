@@ -1,6 +1,6 @@
 cask "aerospace" do
-  version "dev.7"
-  sha256 "4a3c1e6fd1d7e631ae767e1309f0be751eec2c005ab189478e9089b2a6eb540d"
+  version "dev.8"
+  sha256 "4b641a6a92198d7bc5928bd9279a7cc5e16d7a71921ba04139246ec2fcb41d58"
 
   url "https://github.com/luvpame/AeroSpace/releases/download/dev/AeroSpace-v#{version}.zip"
   name "AeroSpace (luvpame fork)"
